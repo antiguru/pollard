@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.12](https://github.com/antiguru/pollard/compare/v0.0.11...v0.0.12) - 2026-12-09
+
+### Fixed
+
+- keep resource cache hints with rmcp 3.12
+
+### Other
+
+- Merge pull request #144 from antiguru/dependabot/cargo/rmcp-3.12.1
+- *(deps)* bump rmcp from 3.10.0 to 3.12.1
+- *(deps)* bump jsonschema from 0.61.2 to 0.63.2
+- *(deps)* bump regex from 1.13.1 to 1.13.2
+- Move fxprof-processed-profile to dev-dependencies
+- Merge remote-tracking branch 'origin/dependabot/cargo/jsonschema-0.61.2' into claude/gifted-wright-yec9t7
+- *(deps)* bump jsonschema from 0.60.2 to 0.61.2
+
 ## [0.0.11](https://github.com/antiguru/pollard/compare/v0.0.10...v0.0.11) - 2026-11-03
 
 ### Other
