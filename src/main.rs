@@ -1,4 +1,4 @@
-use pollard::tools::PollardServer;
+use pollard::tools::{PollardServer, PollardService};
 use rmcp::{ServiceExt, transport::stdio};
 
 const HELP: &str = "\
@@ -42,7 +42,7 @@ async fn run_server() -> Result<(), Box<dyn std::error::Error>> {
         .and_then(|s| s.parse().ok())
         .unwrap_or(4);
 
-    let server = PollardServer::new(capacity);
+    let server = PollardService(PollardServer::new(capacity));
     let service = server.serve(stdio()).await?;
     service.waiting().await?;
     Ok(())
