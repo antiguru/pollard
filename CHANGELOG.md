@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.0](https://github.com/antiguru/pollard/compare/v0.0.11...v0.1.0) - 2026-12-09
+
+### Changed
+
+- Pollard now uses 0.x.y versions. A patch bump (0.1.y) marks a
+  compatible fix, a minor bump (0.x.0) marks a breaking change.
+- Updated rmcp to 3.12.1.
+
+### Fixed
+
+- Keep resource cache hints with rmcp 3.12.
+
+### Other
+
+- Bump jsonschema dev-dependency to 0.63.2 and regex to 1.13.2
+- Move fxprof-processed-profile to dev-dependencies
+
 ## [0.0.11](https://github.com/antiguru/pollard/compare/v0.0.10...v0.0.11) - 2026-11-03
 
 ### Other
