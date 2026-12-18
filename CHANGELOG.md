@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1](https://github.com/antiguru/pollard/compare/v0.1.0...v0.1.1) - 2026-12-18
+
+### Other
+
+- Merge pull request #149 from antiguru/dependabot/cargo/jsonschema-0.65.0
+- *(deps)* bump jsonschema from 0.63.2 to 0.65.0
+
 ## [0.1.0](https://github.com/antiguru/pollard/compare/v0.0.11...v0.1.0) - 2026-12-09
 
 ### Changed
