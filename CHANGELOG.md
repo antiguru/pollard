@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1](https://github.com/antiguru/pollard/compare/v0.1.0...v0.1.1) - 2026-12-30
+
+### Other
+
+- Merge pull request #157 from antiguru/dependabot/cargo/rmcp-3.17.0
+- Merge pull request #156 from antiguru/dependabot/cargo/tokio-1.55.0
+- Merge pull request #154 from antiguru/dependabot/cargo/thiserror-2.0.24
+- *(deps)* bump rmcp from 3.13.0 to 3.17.0
+- *(deps)* bump tokio from 1.54.2 to 1.55.0
+- *(deps)* bump jsonschema from 0.65.0 to 0.67.0
+- *(deps)* bump thiserror from 2.0.21 to 2.0.24
+- Merge pull request #149 from antiguru/dependabot/cargo/jsonschema-0.65.0
+- *(deps)* bump jsonschema from 0.63.2 to 0.65.0
+
 ## [0.1.0](https://github.com/antiguru/pollard/compare/v0.0.11...v0.1.0) - 2026-12-09
 
 ### Changed
